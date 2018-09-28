@@ -25,4 +25,34 @@ TodoListMe website has similar funtionality with our website but also it provide
 
 ## Audit Test Results
 
+Chrome DevTools is used for testing.
+
+General results of audit test:
+
 > ![Statistics](https://github.com/bskscmn/todolist_docs/blob/master/documents/statistics.jpg?raw=true)
+
+### Detailed look for performance results:
+
+According to de audit report;
+
+First Contentful Paint (1.740 ms) and First Meaningful Paint (2.660 ms) appear fastly but Speed Index (6.600 ms),First CPU Idle (11.170 ms) and Time to Interactive (12.580 ms) values need to be improved.
+Loading javascript files is the most time consuming activity. Files needed to be minified and compressed.
+Another thing whih affects the performance is advertisement section from Google Add Services which is loading before loading of tasks from storage.
+
+Detailed performans results are shown in screenshots.
+
+> ![Performance](https://github.com/bskscmn/todolist_docs/blob/master/documents/performance.jpg?raw=true)
+
+> ![PerformanceGraphs](https://github.com/bskscmn/todolist_docs/blob/master/documents/performanceGraph.jpg?raw=true)
+
+*Frame started loading at 2.79s | DOMContentLoaded event at 3.65s | Load event at 5.61s*
+
+Progressive Web App ratio is 4%. Page is not responsive and not easy to use in mobile phones but it has mobile version
+as it is seen on footer.
+
+Accesibility is 47%. The page needed to be approved using lang, alt, id attributes and improved color contrast ratio.
+
+Best Practices is 73%.
+
+SEO is 78%. Only warnings in audit report are viewport meta tag, illegible font sizes. 
+
