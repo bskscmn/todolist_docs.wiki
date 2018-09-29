@@ -54,7 +54,7 @@ as it is seen on footer.
 
 Accesibility is 47%. The page needs to be approved labeling form elements, using lang, alt, id attributes and to be improved color contrast ratio.
 
-Best Practices is 73%.
+Best Practices is 73%. Can be improved by using https, serving all resources over HTTP/2.
 
 SEO is 78%. Only warnings in audit report are viewport meta tag, illegible font sizes. 
 
