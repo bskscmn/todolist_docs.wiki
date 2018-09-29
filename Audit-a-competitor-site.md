@@ -56,5 +56,5 @@ Accesibility is 47%. The page needs to be approved labeling form elements, using
 
 Best Practices is 73%. Can be improved by using https, serving all resources over HTTP/2.
 
-SEO is 78%. Only warnings in audit report are viewport meta tag, illegible font sizes. 
+SEO is 78%. Only warnings in audit report are viewport meta tag and illegible font sizes. 
 
