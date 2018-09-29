@@ -52,7 +52,7 @@ Detailed performans results are shown in screenshots.
 Progressive Web App ratio is 4%. Page is not responsive and not easy to use in mobile phones but it has mobile version
 as it is seen on footer.
 
-Accesibility is 47%. The page needs to be approved using lang, alt, id attributes and to be improved color contrast ratio.
+Accesibility is 47%. The page needs to be approved labeling form elements, using lang, alt, id attributes and to be improved color contrast ratio.
 
 Best Practices is 73%.
 
