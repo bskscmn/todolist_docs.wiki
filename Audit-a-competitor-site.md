@@ -47,10 +47,12 @@ Detailed performans results are shown in screenshots.
 
 *Frame started loading at 2.79s | DOMContentLoaded event at 3.65s | Load event at 5.61s*
 
+### General look for other audit test results
+
 Progressive Web App ratio is 4%. Page is not responsive and not easy to use in mobile phones but it has mobile version
 as it is seen on footer.
 
-Accesibility is 47%. The page needed to be approved using lang, alt, id attributes and improved color contrast ratio.
+Accesibility is 47%. The page needs to be approved using lang, alt, id attributes and to be improved color contrast ratio.
 
 Best Practices is 73%.
 
