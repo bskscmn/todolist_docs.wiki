@@ -27,7 +27,7 @@ Progressive Web App ratio is 38%. App needs to become responsive to use easier o
 
 Accesibility is 58%. The page needs to be approved labeling form elements and to be improved color contrast ratio.
 
-Best Practices is 87%. Can be improved by serving all resources over HTTP/2.
+Best Practices is 87%. Can be improved by serving all resources over HTTP/2 and clearing errors on console.
 
 SEO is 67%. Can be improved by choosing legible font sizes and adding meta tags.
 
