@@ -23,12 +23,12 @@ Detailed performans results are shown in screenshots.
 
 ### General look for other audit test results
 
-Progressive Web App ratio is 38%. 
+Progressive Web App ratio is 38%. App needs to become responsive to use easier on mobile phones.
 
-Accesibility is 58%. 
+Accesibility is 58%. The page needs to be approved labeling form elements and to be improved color contrast ratio.
 
-Best Practices is 87%.
+Best Practices is 87%. Can be improved by serving all resources over HTTP/2.
 
-SEO is 67%. 
+SEO is 67%. Can be improved by choosing legible font sizes and adding meta tags.
 
 
