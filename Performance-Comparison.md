@@ -18,3 +18,13 @@ TodoListMe website has similar funtionality with our website but also it provide
 * Mobile version
 * Advertisement panel for Google Add Services. 
 * Social media links
+
+
+
+
+/***
+|  | Performance  | Progressive Web App  | Accesibility | Best Practices  | SEO |
+| ------------- | ------------- |
+| Todos | 96%  |38%  |58%|87%|67%|
+| TodoListMe  | 42%|4%|47%|73%|78%|
+***/
