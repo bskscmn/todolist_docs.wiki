@@ -1,13 +1,13 @@
 TodoListMe website has similar funtionality with our website but also it provides other functionality which our site does not.
 
-### Common features:
+Common features:
 
 * adding new task
 * editing and deleting the task
 * setting as complete when it is finished.
 * Storing the tasks locally
 
-### Additional features:
+Additional features:
 
 * Ordering, grouping by date
 * Creating multiple todo lists in different categories
@@ -20,11 +20,12 @@ TodoListMe website has similar funtionality with our website but also it provide
 * Social media links
 
 
+|  | **Performance**  | **Progressive Web App**  | **Accesibility** | **Best Practices**  | **SEO** |
+| **Todos** | 96%  |38%  | 58%  |87% | 67% |
+| **TodoListMe**  | 42% | 4% | 47% | 73% | 78% |
+
+|  | **First Contentful Paint**  | **First Meaningful Paint**  | **Speed Index** | **First CPU Idle**  | **Time to Interactive** |
+| **Todos** | 2.190 ms |2.190 ms  | 2.810 ms  |2.190 ms | 2.190 ms |
+| **TodoListMe**  | 1.740 ms| 2.660 ms | 6.600 ms | 11.170 ms | 12.580 ms |
 
 
-/***
-|  | Performance  | Progressive Web App  | Accesibility | Best Practices  | SEO |
-| ------------- | ------------- |
-| Todos | 96%  |38%  |58%|87%|67%|
-| TodoListMe  | 42%|4%|47%|73%|78%|
-***/
