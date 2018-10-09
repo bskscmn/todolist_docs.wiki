@@ -1,5 +1,3 @@
-## Step 1: Fix the bugs
-
 ### Manual bug fixing. 
 
 #### 1. *Problem:* New task can't be added. `js/controller.js` (line 95) 
