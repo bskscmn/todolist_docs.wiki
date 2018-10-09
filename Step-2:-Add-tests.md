@@ -1,5 +1,3 @@
-## Step 2: Add tests
-
 #### Jasmine unit testing
 
 Added some tests to already written ones.
