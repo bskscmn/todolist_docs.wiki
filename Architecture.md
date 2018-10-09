@@ -1,5 +1,3 @@
-## Architecture
-
 The app are based on Vanilla JavaScript MVC (Model–View–Controller) pattern. 
 
 ![MVC](https://github.com/bskscmn/todolist_docs/blob/master/documents/MVC-Process.png?raw=true)
