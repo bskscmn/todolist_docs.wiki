@@ -27,9 +27,13 @@ Finds items based on a query given as a JS object
  * @param {function} callback	 The callback to fire when the query has completed running
 
 >   @example
+
 >   db.find({foo: 'bar', hello: 'world'}, function (data) {
+
 >  	 // data will return any items that have foo: bar and
+
 >  	 // hello: world in their properties
+
 >   });
 
 ```
