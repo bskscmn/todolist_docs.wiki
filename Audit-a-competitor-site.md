@@ -15,8 +15,9 @@ General results of audit test:
 According to de audit report;
 
 First Contentful Paint (1.740 ms) and First Meaningful Paint (2.660 ms) appear fastly but Speed Index (6.600 ms),First CPU Idle (11.170 ms) and Time to Interactive (12.580 ms) values need to be improved.
-Loading javascript files is the most time consuming activity. Files needed to be minified and compressed.
-Another thing whih affects the performance is advertisement section from Google Add Services which is loading before loading of tasks from storage.
+
+Loading javascript files is the most time consuming activity. Files needed to be **minified and compressed**.
+Another thing which affects the performance is **advertisement** section from Google Add Services which is loading before loading of tasks from storage.
 
 Detailed performans results are shown in screenshots.
 
