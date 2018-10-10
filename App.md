@@ -18,5 +18,5 @@ It takes string parameter 'name', the name of new to do list, creates app giving
 	}
 	$on(window, 'load', setView);
 	$on(window, 'hashchange', setView);
-})();
+
 ```
