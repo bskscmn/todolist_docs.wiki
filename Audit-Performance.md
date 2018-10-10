@@ -13,7 +13,8 @@ General results of audit test:
 According to de audit report performance of our app is 96%;
 
 First Contentful Paint (2.190 ms) and First Meaningful Paint (2.190 ms) appear fastly but Speed Index (2.810 ms),First CPU Idle (2.190 ms) and Time to Interactive (2.190 ms) values show that app is fast enough.
-Only advice can be eliminating render-blocking resources which are blocking the first paint of the page. Delivering critical JS/CSS inline and deferring all non-critical JS/styles help to approve the performance
+
+Only advice can be eliminating render-blocking resources which are blocking the first paint of the page. Delivering critical JS/CSS inline and deferring all non-critical JS/styles help to approve the performance.
 
 Detailed performans results are shown in screenshots.
 
