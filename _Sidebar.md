@@ -1,8 +1,11 @@
 * [Home](https://github.com/bskscmn/todolist_docs/wiki)
 * [Architecture](https://github.com/bskscmn/todolist_docs/wiki/Architecture)
+   * [App](https://github.com/bskscmn/todolist_docs/wiki/App)
    * [Model](https://github.com/bskscmn/todolist_docs/wiki/Model)
    * [View](https://github.com/bskscmn/todolist_docs/wiki/View)
    * [Controller](https://github.com/bskscmn/todolist_docs/wiki/Controller)
+   * [Store](https://github.com/bskscmn/todolist_docs/wiki/Store)
+   * [Template](https://github.com/bskscmn/todolist_docs/wiki/Template)
 * [Step 1: Fix The Bugs](https://github.com/bskscmn/todolist_docs/wiki/Step-1:-Fix-the-bugs)
 * [Step 2: Add Tests](https://github.com/bskscmn/todolist_docs/wiki/Step-2:-Add-tests)
 * Step 3: Audit Performance
